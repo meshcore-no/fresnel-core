@@ -10,18 +10,25 @@ Siste versjon ligger under **[Releases](../../releases/latest)**.
 
 | Plattform | Fil |
 |---|---|
-| Windows 10/11 (x64) | `Fresnel-Core-Setup-x.y.z.exe` |
-| macOS (Apple Silicon og Intel) | `Fresnel-Core-x.y.z.dmg` |
-| Raspberry Pi 4/5 og Linux (arm64) | `Fresnel-Core-x.y.z-arm64.AppImage` |
-| Docker (nettleser, Pi eller PC) | se under |
+| Windows 10/11, installasjon | `FresnelCore-Setup-1.0.0-x64.exe` |
+| Windows 10/11, uten installasjon | `FresnelCore-Portable-1.0.0-x64.exe` |
+| Raspberry Pi 4/5 (64-bit) og annen Linux på ARM | `FresnelCore-1.0.0-arm64.AppImage` |
+| Linux på PC (x64) | `FresnelCore-1.0.0-x86_64.AppImage` |
+| Docker på Raspberry Pi (64-bit) | `FresnelCore-Docker-1.0.0-arm64.tar.gz` |
+| Docker på PC | `FresnelCore-Docker-1.0.0-amd64.tar.gz` |
 
-### Docker
+Mac, iPhone og iPad kommer i App Store.
 
+**Windows** viser en advarsel første gang fordi programmet ikke er signert: velg «Mer info» og «Kjør likevel».
+
+**Linux og Raspberry Pi:** `chmod +x FresnelCore-1.0.0-*.AppImage`, og start fila.
+
+**Docker:**
 ```bash
-docker run -d -p 8080:80 --name fresnel-core ghcr.io/meshcore-no/fresnel-core:latest
+docker load < FresnelCore-Docker-1.0.0-arm64.tar.gz
+docker run -d -p 8080:80 --restart unless-stopped --name fresnel-core fresnel-core:1.0.0-arm64
 ```
-
-Åpne deretter `http://<maskinen>:8080` i nettleseren. Imaget finnes for både arm64 (Raspberry Pi) og amd64 (PC).
+Åpne `http://<maskinen>:8080` i nettleseren. På PC bytter du `arm64` med `amd64`.
 
 ## Hva den gjør
 
@@ -32,12 +39,12 @@ docker run -d -p 8080:80 --name fresnel-core ghcr.io/meshcore-no/fresnel-core:la
 - **Utvid nettet:** forslag til beste plass for neste repeater.
 - **Sikt:** hva ser jeg herfra, med 3D-panorama.
 - **MeshCore-profiler:** ferdige radio- og enhetsprofiler, med varsel om EU-grenser for effekt.
-- **Felles nett:** en delt oversikt over faste repeatere og romservere, som også virker uten dekning.
+- **Felles nett:** en delt oversikt over faste noder og plasser med strøm og mast.
 - **Deling:** PDF-rapport og del-lenke for en link.
 
 ## Felles nett
 
-Faste MeshCore-repeatere og romservere i Norge samles i én åpen fil: [meshcore-no/fresnel-core-nett](https://github.com/meshcore-no/fresnel-core-nett). Der kan du også [melde inn en node](https://github.com/meshcore-no/fresnel-core-nett/issues/new?template=ny-node.yml).
+Faste MeshCore-noder og andre plasser med strøm og mast i Norge samles i én åpen fil: [meshcore-no/fresnel-core-nett](https://github.com/meshcore-no/fresnel-core-nett). Der kan du også [melde inn en plass eller node](https://github.com/meshcore-no/fresnel-core-nett/issues/new?template=ny-node.yml).
 
 ## Tilbakemeldinger
 
