@@ -10,28 +10,29 @@ Siste versjon ligger under **[Releases](../../releases/latest)**.
 
 | Plattform | Fil |
 |---|---|
-| Windows 10/11, installasjon | `FresnelCore-Setup-1.0.0-x64.exe` |
-| Windows 10/11, uten installasjon | `FresnelCore-Portable-1.0.0-x64.exe` |
-| Raspberry Pi 4/5 (64-bit) og annen Linux på ARM | `FresnelCore-1.0.0-arm64.AppImage` |
-| Linux på PC (x64) | `FresnelCore-1.0.0-x86_64.AppImage` |
-| Docker på Raspberry Pi (64-bit) | `FresnelCore-Docker-1.0.0-arm64.tar.gz` |
-| Docker på PC | `FresnelCore-Docker-1.0.0-amd64.tar.gz` |
+| Windows 10/11, installasjon | `FresnelCore-Setup-1.1.0-x64.exe` |
+| Windows 10/11, uten installasjon | `FresnelCore-Portable-1.1.0-x64.exe` |
+| Raspberry Pi 4/5 (64-bit) og annen Linux på ARM | `FresnelCore-1.1.0-arm64.AppImage` |
+| Linux på PC (x64) | `FresnelCore-1.1.0-x86_64.AppImage` |
+| Docker på Raspberry Pi (64-bit) | `FresnelCore-Docker-1.1.0-arm64.tar.gz` |
+| Docker på PC | `FresnelCore-Docker-1.1.0-amd64.tar.gz` |
 
-Mac, iPhone og iPad kommer i App Store.
+**Mac, iPhone og iPad:** [App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669) · [Mac App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669?platform=mac)
 
 **Windows** viser en advarsel første gang fordi programmet ikke er signert: velg «Mer info» og «Kjør likevel».
 
-**Linux og Raspberry Pi:** `chmod +x FresnelCore-1.0.0-*.AppImage`, og start fila.
+**Linux og Raspberry Pi:** `chmod +x FresnelCore-1.1.0-*.AppImage`, og start fila.
 
 **Docker:**
 ```bash
-docker load < FresnelCore-Docker-1.0.0-arm64.tar.gz
-docker run -d -p 8080:80 --restart unless-stopped --name fresnel-core fresnel-core:1.0.0-arm64
+docker load < FresnelCore-Docker-1.1.0-arm64.tar.gz
+docker run -d -p 8080:80 --restart unless-stopped --name fresnel-core fresnel-core:1.1.0-arm64
 ```
 Åpne `http://<maskinen>:8080` i nettleseren. På PC bytter du `arm64` med `amd64`.
 
 ## Hva den gjør
 
+- **Mitt nett:** se om alle nodene når hverandre, og få forslag når nettet ikke henger sammen.
 - **Radiolinker:** terrengprofil med Fresnel-sone, linkbudsjett, skog og årstid, refleksjon fra vann og linker med flere hopp.
 - **Høyde som trengs:** hvor mye en mast må heves for fri sikt.
 - **Finn rute automatisk:** en kjede av repeatere mellom to punkter, helst via plasser som allerede har utstyr og strøm.
@@ -40,7 +41,8 @@ docker run -d -p 8080:80 --restart unless-stopped --name fresnel-core fresnel-co
 - **Sikt:** hva ser jeg herfra, med 3D-panorama.
 - **MeshCore-profiler:** ferdige radio- og enhetsprofiler, med varsel om EU-grenser for effekt.
 - **Felles nett:** en delt oversikt over faste noder og plasser med strøm og mast.
-- **Deling:** PDF-rapport og del-lenke for en link.
+- **Hva hvis:** hva høyere mast, bedre antenne eller mer effekt gir.
+- **Deling:** PDF-rapport, del-lenke, og tallene bak beregningen som CSV eller JSON.
 
 ## Felles nett
 
