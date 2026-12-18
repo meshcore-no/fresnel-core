@@ -2,6 +2,8 @@
 
 Planleggingsverktøy for **MeshCore-nett i Norge**. Du tegner i kartet og ser om linkene holder, hvor nodene når ut og hvor neste repeater bør stå. Terrenget kommer fra Kartverket.
 
+![Fresnel Core med radiolink over Kvæfjorden og linkprofil med Fresnel-sone](bilder/fresnel-core.jpg)
+
 **Nettside:** [www.meshcore.no](https://www.meshcore.no)
 
 ## Last ned
