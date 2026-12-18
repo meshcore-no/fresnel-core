@@ -6,6 +6,8 @@ Planleggingsverktøy for **MeshCore-nett i Norge**. Du tegner i kartet og ser om
 
 **Nettside:** [www.meshcore.no](https://www.meshcore.no)
 
+**Mac, iPhone og iPad:** [App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669) · [Mac App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669?platform=mac)
+
 ## Last ned
 
 Siste versjon ligger under **[Releases](../../releases/latest)**.
@@ -18,8 +20,6 @@ Siste versjon ligger under **[Releases](../../releases/latest)**.
 | Linux på PC (x64) | `FresnelCore-1.1.0-x86_64.AppImage` |
 | Docker på Raspberry Pi (64-bit) | `FresnelCore-Docker-1.1.0-arm64.tar.gz` |
 | Docker på PC | `FresnelCore-Docker-1.1.0-amd64.tar.gz` |
-
-**Mac, iPhone og iPad:** [App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669) · [Mac App Store](https://apps.apple.com/no/app/fresnel-core/id6846584669?platform=mac)
 
 **Windows** viser en advarsel første gang fordi programmet ikke er signert: velg «Mer info» og «Kjør likevel».
 
